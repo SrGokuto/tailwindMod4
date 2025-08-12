@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Sol Dorado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./tailwind.config.js"></script>
+  </head>
+  <body class="bg-crema text-verde1 font-sans">
+    <!-- Encabezado -->
+    <header class="flex justify-between items-center p-4 bg-verde1 text-white">
+      <h1 class="text-2xl font-bold">☕ Café Sol Dorado</h1>
+      <nav class="hidden md:flex gap-4">
+        <a href="#" class="hover:text-cobre transition">Inicio</a>
+        <a href="#productos" class="hover:text-cobre transition">Productos</a>
+        <a href="#nosotros" class="hover:text-cobre transition">Acerca</a>
+        <a href="#contacto" class="hover:text-cobre transition">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- Bienvenida -->
+    <section class="text-center p-8">
+      <h2 class="text-3xl font-bold mb-4">
+        El aroma que despierta tus sentidos
+      </h2>
+      <p class="mb-6">
+        Disfruta de nuestro café artesanal, tostado con pasión y servido con
+        calidez.
+      </p>
+      <img src="./assets/cafe.png" alt="Taza de café" class="mx-auto w-48">
+    </section>
+
+    <!-- Catálogo -->
+    <section id="productos" class="p-8 bg-grisclaro">
+      <h3 class="text-2xl font-bold mb-6 text-center">Nuestros Productos</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div
+          class="bg-white rounded-lg shadow-lg p-4 transform hover:scale-105 transition"
+        >
+          <img
+            src="./assets/expresso.jpg"
+            alt="Café Espresso"
+            class="rounded-lg h-40 w-full object-cover"
+          >
+          <h4 class="mt-4 font-bold">Espresso Intenso</h4>
+          <p>Aroma fuerte y sabor profundo para los amantes del café puro.</p>
+          <p class="mt-2 font-bold text-cobre">$10000 COP</p>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow-lg p-4 transform hover:scale-105 transition"
+        >
+          <img
+            src="./assets/latte.jpg"
+            alt="Café Latte"
+            class="rounded-lg h-40 w-full object-cover"
+          >
+          <h4 class="mt-4 font-bold">Latte Cremoso</h4>
+          <p>Perfecto equilibrio entre café y leche vaporizada.</p>
+          <p class="mt-2 font-bold text-cobre">$8000 COP</p>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow-lg p-4 transform hover:scale-105 transition"
+        >
+          <img
+            src="./assets/cappuccino.jpg"
+            alt="Cappuccino"
+            class="rounded-lg h-40 w-full object-cover"
+          >
+          <h4 class="mt-4 font-bold">Cappuccino Espumoso</h4>
+          <p>Espuma suave y un toque de cacao para acompañar.</p>
+          <p class="mt-2 font-bold text-cobre">$11000 COP</p>
+        </div>
+        <div
+          class="bg-white rounded-lg shadow-lg p-4 transform hover:scale-105 transition"
+        >
+          <img
+            src="./assets/cold_brew.jpg"
+            alt="Cold Brew"
+            class="rounded-lg h-40 w-full object-cover"
+          >
+          <h4 class="mt-4 font-bold">Cold Brew</h4>
+          <p>
+            Refrescante café infusionado en frío, ideal para días calurosos.
+          </p>
+          <p class="mt-2 font-bold text-cobre">$12000 COP</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acerca de nosotros -->
+    <section id="nosotros" class="p-8">
+      <h3 class="text-2xl font-bold mb-4">Acerca de Nosotros</h3>
+      <p class="text-center">
+        En Café Sol Dorado creemos en el arte del café. Seleccionamos granos de
+        la más alta calidad y los tostamos con dedicación para crear
+        experiencias únicas en cada taza.
+      </p>
+    </section>
+
+    <!-- Contacto -->
+    <section
+      id="contacto"
+      class="p-8 bg-verde2 flex flex-col text-center text-white"
+    >
+      <h3 class="text-2xl font-bold mb-4">Contáctanos</h3>
+      <form class="grid gap-4 max-w-lg mx-auto">
+        <input
+          type="text"
+          placeholder="Nombre"
+          class="p-2 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-cobre"
+        >
+        <input
+          type="email"
+          placeholder="Correo"
+          class="p-2 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-cobre"
+        >
+        <textarea
+          placeholder="Mensaje"
+          class="p-2 rounded-lg text-black focus:outline-none focus:ring-2 focus:ring-cobre"
+        ></textarea>
+        <button
+          class="bg-cobre text-white py-2 rounded-lg hover:scale-105 transition"
+        >
+          Enviar
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="p-4 bg-verde1 text-white text-center flex flex-col justify-between md:flex-row"
+    >
+      <a href="https://www.youtube.com/srgokuto" target="_blank">YouTube</a>
+      <p class="">2025 Café Sol Dorado | Jeonardo Perche | License GNU GPL</p>
+      <a href="https://www.tiktok.com/@gokutoxd" target="_blank">TikTok</a>
+    </footer>
+  </body>
+</html>
